@@ -2,14 +2,14 @@
 
 - 실행 페이지: https://aesun2398.github.io/portfolio-oop/
 - 동작 확인 페이지: https://aesun2398.github.io/portfolio-oop/test.html
-- 이전 코드: [여기에 1차 커밋 주소]
-- 변경 내용: [여기에 2차 커밋 주소]
+- 이전 코드: https://github.com/aesun2398/portfolio-oop/commit/6e4da4e1ae09bbe292e896e18e98e4e9cc1c14b4
+- 변경 내용: https://github.com/aesun2398/portfolio-oop/compare/6e4da4e...main
 
 ## 실행 방법
 
 `index.html`을 브라우저로 엽니다. 설치할 것은 없습니다. `test.html`을 열면 확인 사례가 자동으로 실행됩니다.
 
-새 프로젝트는 `oop/data.js`에 항목 하나를 추가하면 됩니다. 제목과 시작월(`YYYY-MM`)은 필수이고 다른 파일은 고치지 않습니다.
+새 프로젝트는 `data.js`에 항목 하나를 추가하면 됩니다. 제목과 시작월(`YYYY-MM`)은 필수이고 다른 파일은 고치지 않습니다.
 
 ## 1. 무엇을 왜 개선했는가
 
