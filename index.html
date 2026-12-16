@@ -29,7 +29,7 @@
       margin-top: 28px;
     }
     .tag {
-      display: inline-block;
+   display: inline-block;
       background: #ddf4ff;
       color: #0969da;
       padding: 4px 10px;
@@ -40,6 +40,7 @@
     a { color: #0969da; text-decoration: none; }
     a:hover { text-decoration: underline; }
   </style>
+  <link rel="stylesheet" href="oop/style.css">
 </head>
 <body>
   <div class="container">
@@ -59,11 +60,20 @@
       <span class="tag">Spring Boot</span>
     </div>
 
-    <h2>Projects</h2>
-    <ul>
-      <li><strong>피부 리포트 웹사이트 개발</strong> 백엔드 구현</li>
-      <li><strong>운세 웹사이트 개발</strong> 백엔드 구현</li>
-    </ul>
+    <section id="pf-projects">
+      <h2>Projects</h2>
+      <div class="pf-controls">
+        <input class="pf-search" type="search" placeholder="프로젝트 검색" aria-label="프로젝트 검색">
+        <select class="pf-sort" aria-label="정렬">
+          <option value="newest">최신순</option>
+          <option value="oldest">오래된순</option>
+        </select>
+        <button class="pf-reset" type="button">조건 초기화</button>
+      </div>
+      <div class="pf-tags"></div>
+      <p class="pf-count" aria-live="polite"></p>
+      <div class="pf-list"></div>
+    </section>
 
     <h2>Contact</h2>
     <ul>
@@ -71,5 +81,13 @@
       <li><strong>Email:</strong> aesun4@gmail.com</li>
     </ul>
   </div>
+
+  <script src="oop/Project.js"></script>
+  <script src="oop/ProjectCollection.js"></script>
+  <script src="oop/ProjectFilter.js"></script>
+  <script src="oop/ProjectView.js"></script>
+  <script src="oop/PortfolioApp.js"></script>
+  <script src="oop/data.js"></script>
+  <script src="oop/main.js"></script>
 </body>
 </html>
