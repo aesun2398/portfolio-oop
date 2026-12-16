@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>동작 확인</title>
+  <style>
+    body { font-family: sans-serif; margin: 30px; }
+    table { border-collapse: collapse; }
+    th, td { border: 1px solid #bbb; padding: 8px; text-align: left; }
+    .pass { color: #176b2c; } .fail { color: #b00020; }
+  </style>
+</head>
+<body>
+  <h1>동작 확인 결과</h1>
+  <p id="summary"></p>
+  <table>
+    <thead><tr><th>확인 사례</th><th>예상 결과</th><th>실제 결과</th><th>판정</th></tr></thead>
+    <tbody id="results"></tbody>
+  </table>
+  <script src="oop/Project.js"></script>
+  <script src="oop/ProjectCollection.js"></script>
+  <script src="oop/ProjectFilter.js"></script>
+  <script src="oop/tests.js"></script>
+</body>
+</html>
